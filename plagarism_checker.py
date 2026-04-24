@@ -1,5 +1,5 @@
 """
-Project: Smart Plagiarism Checker
+Project:Plagiarism Checker
 
 Description:
 A Python application that compares two text inputs and calculates 
